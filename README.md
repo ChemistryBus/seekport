@@ -4,7 +4,7 @@
 
 <p align="center"><strong>把 DeepSeek 官方的 Search / Fetch API 接到任何 Agent</strong></p>
 <p align="center">不换模型 · 不挑 harness · 零依赖 · Agent Skill + MCP · 先搜索候选，再抓取原文</p>
-<p align="center"><strong>v0.1.3 — Full-width Tables and Bilingual About</strong></p>
+<p align="center"><strong>v0.1.4 — Model-agnostic Positioning and Key Setup</strong></p>
 
 <p align="center">
   <a href="https://github.com/ChemistryBus/seekport/actions/workflows/test.yml"><img src="https://github.com/ChemistryBus/seekport/actions/workflows/test.yml/badge.svg" alt="tests"></a>

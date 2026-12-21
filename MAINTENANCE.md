@@ -40,10 +40,12 @@ cd "/Users/wubolong/Documents/Claude/Github Seekport"
 ## 发布新版本
 
 ```bash
-git tag -a v0.1.1 -m "seekport v0.1.1"
-git push origin v0.1.1
-gh release create v0.1.1 --title "v0.1.1" --notes "这一版改了什么"
+git tag -a vX.Y.Z -m "seekport vX.Y.Z"
+git push origin vX.Y.Z
+gh release create vX.Y.Z --title "vX.Y.Z" --notes "这一版改了什么"
 ```
+
+发布前：把 `scripts/ds_core.py` 里的 `__version__` 和两份 README 顶部的版本横幅改成同一个版本号，跑一遍测试，等维护者确认后再 push。
 
 ## 出问题时
 
@@ -59,6 +61,8 @@ gh release create v0.1.1 --title "v0.1.1" --notes "这一版改了什么"
 | `README.md` / `README.en.md` | 项目主页（中 / 英） |
 | `SKILL.md` | Agent Skill 说明 |
 | `scripts/ds_core.py` | 核心库 |
+| `scripts/errors.py` | 错误类型 |
+| `scripts/spend.py` | 每日预算账本 |
 | `scripts/cli.py` | 命令行 |
 | `mcp/seekport_mcp.py` | MCP server |
 | `tests/` | 自动测试 |

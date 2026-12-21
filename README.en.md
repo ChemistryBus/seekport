@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Bridge DeepSeek's official Search / Fetch API to any agent</strong></p>
 <p align="center">Any model · any harness · zero dependencies · Agent Skill + MCP · search candidates, then fetch the primary source</p>
-<p align="center"><strong>v0.1.3 — Full-width Tables and Bilingual About</strong></p>
+<p align="center"><strong>v0.1.4 — Model-agnostic Positioning and Key Setup</strong></p>
 
 <p align="center">
   <a href="https://github.com/ChemistryBus/seekport/actions/workflows/test.yml"><img src="https://github.com/ChemistryBus/seekport/actions/workflows/test.yml/badge.svg" alt="tests"></a>
