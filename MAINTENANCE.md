@@ -47,6 +47,8 @@ gh release create vX.Y.Z --title "vX.Y.Z" --notes "这一版改了什么"
 
 发布前：把 `scripts/ds_core.py` 里的 `__version__` 和两份 README 顶部的版本横幅改成同一个版本号，跑一遍测试，等维护者确认后再 push。
 
+Release 标题用英文（如 `v0.1.4 — Model-agnostic Positioning and Key Setup`）；Release 说明文字做中英双语，**中文在前、English 在后**。
+
 ## 出问题时
 
 - **测试红了**：把 Actions 里的报错复制给 Claude。
